@@ -22,4 +22,4 @@ It uses [Stream Factory](https://github.com/Hypsworks/stream-factory/tree/main/h
 
 It stops after 40 Claude calls a day (`MAX_DAILY_CLAUDE_CALLS`).
 
-`npm test` runs every tool's tests.
+`npm test` runs every tool's tests. `npm run check` opens every overlay in Chrome or Edge and fails if one is blank, cut off, hiding the game or showing errors. `npm run prove` shows that the check catches those.
