@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Countdown</title>
+<style>
+body { margin: 0; color: #fff; font: 700 48px system-ui; text-align: center; text-shadow: 0 2px 8px #000 }
+#time { font-size: 160px; line-height: 1; font-variant-numeric: tabular-nums }
+</style>
+<div id="text"></div>
+<div id="time"></div>
+<script src="logic.js"></script>
+<script>
+const settings = new URLSearchParams(location.search);
+const end = Date.now() + (Number(settings.get('minutes')) || 5) * 60000;
+document.getElementById('text').textContent = settings.get('text') ?? 'Starting soon';
+const show = () => document.getElementById('time').textContent = formatTime(end - Date.now());
+show();
+setInterval(show, 250);
+</script>
+</html>

@@ -1,0 +1,1 @@
+{ "name": "streamer-factory", "private": true, "scripts": { "test": "node --test" } }
